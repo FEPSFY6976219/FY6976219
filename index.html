@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human power generation in fitness facilities</title>
+<style>
+  :root { --blue:#1f3a5f; --accent:#2e7d6b; --bg:#f6f8fa; --text:#1d2430; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--text); background:var(--bg); line-height:1.65; }
+  .banner { background:var(--blue); color:#fff; padding:14px 24px; font-family:Arial, sans-serif; letter-spacing:.04em; }
+  .banner small { opacity:.8; display:block; font-size:.8rem; }
+  header.hero { background:#fff; border-bottom:4px solid var(--accent); padding:32px 24px; }
+  .wrap { max-width:860px; margin:0 auto; }
+  h1 { font-family:Arial, sans-serif; color:var(--blue); font-size:1.9rem; line-height:1.25; margin:0 0 8px; }
+  h2 { font-family:Arial, sans-serif; color:var(--blue); border-bottom:2px solid var(--accent); padding-bottom:4px; margin-top:2rem; }
+  nav.toc { background:#fff; border:1px solid #d5dce4; border-radius:8px; padding:12px 20px; margin:24px 0; font-family:Arial, sans-serif; }
+  nav.toc ul { list-style:none; margin:6px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px 18px; }
+  nav.toc a { color:var(--blue); text-decoration:none; font-weight:bold; }
+  nav.toc a:hover { text-decoration:underline; }
+  .meta { font-family:Arial, sans-serif; font-size:.9rem; color:#4a5565; display:flex; flex-wrap:wrap; gap:6px 24px; }
+  .abstract { background:#fff; border-left:5px solid var(--accent); padding:12px 20px; border-radius:0 8px 8px 0; }
+  table { border-collapse:collapse; width:100%; background:#fff; font-family:Arial, sans-serif; font-size:.92rem; margin:8px 0 20px; }
+  caption { text-align:left; font-weight:bold; padding:6px 0; color:var(--blue); caption-side:top; }
+  th, td { border:1px solid #c7d0da; padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--blue); color:#fff; }
+  a { color:#175c9c; }
+  .refs p { padding-left:2em; text-indent:-2em; word-break:break-word; }
+  .calc { background:#fff; border:1px solid #d5dce4; border-radius:8px; padding:16px 20px; font-family:Arial, sans-serif; }
+  .calc label { display:block; margin-top:10px; font-size:.92rem; }
+  .calc output { font-weight:bold; color:var(--accent); }
+  .result { margin-top:14px; font-size:1.05rem; }
+  .media { background:#fff; border:1px solid #d5dce4; border-radius:8px; padding:16px 20px; font-family:Arial, sans-serif; }
+  footer { text-align:center; font-family:Arial, sans-serif; font-size:.85rem; color:#657080; padding:24px; }
+  @media (max-width:600px){ h1{font-size:1.5rem;} th,td{padding:6px;} }
+</style>
+</head>
+<body>
+
+<!-- Banner (lab H2): upload WebBanner2026.png to the same repository -->
+<img src="WebBanner2026.png" alt="University of Surrey banner" style="width:100%;max-width:1200px;display:block;margin:0 auto;">
+<div class="wrap" style="padding:8px 24px 0;">
+  <h1 style="font-size:1.4rem;margin:8px 0 0;"><b>ENG0018 Computer Laboratory 2026/27</b></h1>
+  <h2 style="border:none;margin:0;font-size:1rem;color:#444;">Student URN: 6976219</h2>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h2 id="article-title" style="font-size:1.8rem;border:none;margin:0 0 8px;">Human power generation in fitness facilities: how much energy can exercise really supply?</h2>
+
+    <div class="meta" style="display:block">
+      <!-- //////////////// Adding last update (lab H3) //////////////// -->
+      <div id="last-updated">Loading last update time...</div>
+      <!-- Verify Button -->
+      <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px 0; padding: 8px 16px;">Verify Last Modified Time</button>
+      <!-- //////////////// Word count (lab H3) //////////////// -->
+      <p id="totalWordCount"></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="toc" aria-label="Table of contents">
+    <strong>Contents</strong>
+    <ul>
+      <li><a href="#abstract">Abstract</a></li>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#how-it-works">How it works</a></li>
+      <li><a href="#evidence">Evidence and applications</a></li>
+      <li><a href="#discussion">Limitations and discussion</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#references">References</a></li>
+      <li><a href="#presentation">Presentation</a></li>
+    </ul>
+  </nav>
+
+  <!-- Abstract is NOT part of the 800-1000 word count -->
+  <section id="abstract">
+    <h2>Abstract</h2>
+    <div class="abstract">
+      <p>Gyms use a lot of electricity for lights, fans and machines. The energy people use when they exercise is usually lost as heat. This article looks at how much electricity people can make by exercising in a gym, and whether this could help power the gym. It uses peer-reviewed studies and reports to compare different machines, and explains how a generator turns movement into electricity. A person makes only a small amount, an estimated 62.8 Wh from 30 minutes of moderate exercise, which covers only part of what a gym uses. The amount depends on how many people exercise, how well the energy is converted and how much the equipment costs. It is best used as an extra source for small devices and to encourage members, not as the main power for a gym.</p>
+    </div>
+  </section>
+
+  <!-- Main article text (counted): Introduction to Conclusion -->
+  <div id="article-text">
+
+  <section id="introduction">
+    <h2>Introduction</h2>
+    <p>Gyms use a lot of electricity for equipment, lights and air conditioning. Meanwhile, most of the energy people put into exercise is lost as heat (<a href="#ref-moska">Moska and Łebkowski, 2025</a>). Energy harvesting means catching the energy from movement and turning it into electricity. Some gyms already do this. Their bikes send electricity back to the grid, or track how much each person makes and reward them for it (<a href="#ref-silver">Silver, 2016</a>). This article asks if exercise can make enough electricity to cover some of what a gym uses. It explains how this works, compares how much electricity it can make, and looks at its limits.</p>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+    <p>A workout turns into electricity in three steps. First, your body turns food into energy and uses oxygen to power your muscles. When you pedal, row or step, your muscles push on the machine. Second, pedals, belts or gears pass that movement to a spinning shaft. Third, the shaft turns a generator. In a generator, magnets move past coils of wire, which pushes an electric current around a circuit.</p>
+    <p>Some energy is lost at every step. Efficiency means how much energy gets through a step without being wasted, usually as heat. Your muscles turn most of their energy into heat, and only about 18 to 25% becomes useful movement. A generator then turns about 60 to 95% of that movement into electricity (<a href="#ref-moska">Moska and Łebkowski, 2025</a>). Friction in chains and belts, and the equipment that charges a battery, waste a little more. So only a small part of the energy your body uses ends up as electricity. In the review's example, which uses assumed numbers, a person using about 837 W of body energy makes only about 126 W of electricity, roughly 15% (<a href="#ref-moska">Moska and Łebkowski, 2025</a>). Think of passing a leaky bucket of energy from hand to hand: some spills at every handover.</p>
+  </section>
+
+  <section id="evidence">
+    <h2>Evidence and applications</h2>
+    <table>
+      <caption>Table 1: Reported electricity output and savings from exercise equipment</caption>
+      <thead>
+        <tr><th>Source</th>
+<th>Equipment / situation</th>
+<th>Result</th>
+<th>Type of result</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="#ref-ihsan">Ihsan and Viswanathan (2020)</a></td>
+<td>Static bike in a college gym</td>
+<td>About 20% of the gym room's energy cost saved</td>
+<td>Estimate</td></tr>
+        <tr><td><a href="#ref-musharraf">Musharraf, Saleem and Iqbal (2019)</a></td>
+<td>Outdoor gym cross trainers and bikes</td>
+<td>50 to 100 W per machine, depending on user fitness</td>
+<td>Reported figure (company data)</td></tr>
+        <tr><td><a href="#ref-silver">Silver (2016)</a></td>
+<td>Cycling for an hour</td>
+<td>50 to 150 W</td>
+<td>Engineer's estimate, quoted in the article</td></tr>
+      </tbody>
+    </table>
+    <p>For one person, electricity generation is modest. Table 1 summarises the figures from the sources. Watts (W) measure power, how fast electricity is produced at a given moment, while watt-hours (Wh) measure energy, the total produced over time. Outdoor gym cross trainers and bikes are reported to generate about 50 to 100 W each, depending on the user's fitness (<a href="#ref-musharraf">Musharraf, Saleem and Iqbal, 2019</a>), and an engineer's estimate quoted by <a href="#ref-silver">Silver (2016)</a> is 50 to 150 W during an hour of cycling. A model of 30 minutes of moderate exercise gives about 62.8 Wh (<a href="#ref-moska">Moska and Łebkowski, 2025</a>), which is consistent with these figures, since it equals about 126 W for half an hour.</p>
+    <p>Scaling up to a whole gym is harder, and the type of evidence matters. None of the figures in Table 1 comes from testing a whole gym: one is reported by a manufacturer and the others are estimates based on assumptions. In a case study, one static bike needed 12 to 15 hours of riding to fully charge a car battery, which could then power two energy-efficient lamps for about 13 hours (<a href="#ref-ihsan">Ihsan and Viswanathan, 2020</a>). The same study estimated that fitting generators to cardio equipment could save about 20% of a college gym room's energy cost. This looks large next to one person's output, but it depends on many machines being used, since a single bike contributes very little on its own.</p>
+  </section>
+
+  <section id="discussion">
+    <h2>Limitations and discussion</h2>
+    <p>Overall, the evidence suggests that exercise microgeneration cannot replace a gym's main electricity supply, but it can be a useful extra. Output per person stays small because energy is lost at every stage of conversion: in the model's assumed example, only about 15% of the body's energy ends up as electricity (<a href="#ref-moska">Moska and Łebkowski, 2025</a>). Gym-wide savings depend heavily on real-world conditions. One static bike needed 12 to 15 hours of riding to charge a car battery, so meaningful totals need many machines in regular use (<a href="#ref-ihsan">Ihsan and Viswanathan, 2020</a>). Even the estimated saving of about 20% of a college gym room's energy cost is a partial offset, not a replacement for the grid. Energy-generating bikes can also cost more than some ordinary ones (<a href="#ref-silver">Silver, 2016</a>), which makes large installations harder to justify on energy savings alone.</p>
+    <p>In my judgement, exercise power is best treated as a supplementary measure. A single workout produces too little electricity to run heavy loads such as heating and cooling on its own. It works better for small local loads, such as lamps, and for engaging members: one gym described by <a href="#ref-silver">Silver (2016)</a> tracks each rider's output and offers membership discounts for it.</p>
+  </section>
+
+  <section id="conclusion">
+    <h2>Conclusion</h2>
+    <p>Gym exercise can offset only part of a gym's electricity use, not replace its main supply, but it is a useful extra. Each workout produces little electricity after conversion losses, noticeable savings need many machines used regularly, and energy-generating equipment costs more than standard gear. It is best used to power small local devices and to get members thinking about energy. If efficiency and costs improve, it could play a larger role alongside other ways of saving energy.</p>
+  </section>
+
+  </div><!-- end #article-text -->
+
+  <!-- Reference list is NOT part of the word count -->
+  <section id="references" class="refs">
+    <h2>References</h2>
+    <p id="ref-ihsan">Ihsan, M. and Viswanathan, V. (2020) 'Self-powering gyms: a case study on energy harvesting from a static bicycle', <em>ASME International Mechanical Engineering Congress and Exposition</em>, Salt Lake City, Utah, USA. doi: 10.1115/IMECE2019-11972. Available at: <a href="https://scholarworks.sjsu.edu/faculty_rsca/4421" target="_blank" rel="noopener">https://scholarworks.sjsu.edu/faculty_rsca/4421</a> (Accessed: 10 December 2026).</p>
+    <p id="ref-moska">Moska, W. and Łebkowski, A. (2025) 'Microgeneration of electricity in gyms: a review and conceptual study', <em>Energies</em>, 18(11), 2912. Available at: <a href="https://mdpi.com/1996-1073/18/11/2912" target="_blank" rel="noopener">https://mdpi.com/1996-1073/18/11/2912</a> (Accessed: 10 December 2026).</p>
+    <p id="ref-musharraf">Musharraf, M., Saleem, I. and Iqbal, F. (2019) 'Theoretical design of energy generating gymnasium pull-down machine for green, renewable and sustainable energy production', <em>Trends in Renewable Energy</em>, 5(1), pp. 47–59. doi: 10.17737/tre.2019.5.1.0086. Available at: <a href="https://core.ac.uk/download/300330434.pdf" target="_blank" rel="noopener">https://core.ac.uk/download/300330434.pdf</a> (Accessed: 10 December 2026).</p>
+    <p id="ref-silver">Silver, A. (2016) 'Are stationary bikes that generate electricity making a comeback?', <em>IEEE Spectrum</em>, 22 December. Available at: <a href="https://spectrum.ieee.org/bikes-that-generate-electricity-are-making-a-comeback" target="_blank" rel="noopener">https://spectrum.ieee.org/bikes-that-generate-electricity-are-making-a-comeback</a> (Accessed: 10 December 2026).</p>
+  </section>
+
+  <!-- Interactive element (outside the counted article text) -->
+  <section id="calculator">
+    <h2>Try it: how much electricity can a workout make?</h2>
+    <div class="calc">
+      <p>Based on the model in Moska and Łebkowski (2025). Move the sliders to see how losses at each step change the result.</p>
+      <label>Oxygen use: <output id="o-vo2">2.5</output> L/min
+        <input type="range" id="vo2" min="1" max="4" step="0.1" value="2.5" style="width:100%"></label>
+      <label>Body efficiency: <output id="o-bio">20</output>%
+        <input type="range" id="bio" min="18" max="25" step="1" value="20" style="width:100%"></label>
+      <label>Generator efficiency: <output id="o-el">75</output>%
+        <input type="range" id="el" min="60" max="95" step="1" value="75" style="width:100%"></label>
+      <label>Time: <output id="o-t">30</output> minutes
+        <input type="range" id="t" min="5" max="60" step="5" value="30" style="width:100%"></label>
+      <p class="result" id="calc-result"></p>
+    </div>
+  </section>
+
+  <!-- Presentation -->
+  <section id="presentation">
+    <h2>Presentation</h2>
+    <div class="media">
+      <p><!-- Add your slides (max 5, title on slide 1) and your 4 to 5 minute audio recording here, as shown in the labs. --></p>
+      <p>[ADD SLIDES AND AUDIO HERE]</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>FEPS Foundation Year Conference project, ENG0018</footer>
+
+<script>
+  // Calculator: Pel = eta_el * eta_bio * (VO2 * 335 W per L/min); energy = Pel * hours
+  (function () {
+    var ids = ['vo2', 'bio', 'el', 't'];
+    function update() {
+      var vo2 = parseFloat(document.getElementById('vo2').value);
+      var bio = parseFloat(document.getElementById('bio').value) / 100;
+      var el = parseFloat(document.getElementById('el').value) / 100;
+      var t = parseFloat(document.getElementById('t').value);
+      document.getElementById('o-vo2').textContent = vo2;
+      document.getElementById('o-bio').textContent = Math.round(bio * 100);
+      document.getElementById('o-el').textContent = Math.round(el * 100);
+      document.getElementById('o-t').textContent = t;
+      var pmet = vo2 * 335;
+      var pel = el * bio * pmet;
+      var wh = pel * (t / 60);
+      document.getElementById('calc-result').textContent =
+        'Body energy use: ' + pmet.toFixed(0) + ' W. Electrical power: ' + pel.toFixed(0) +
+        ' W. Energy over ' + t + ' minutes: ' + wh.toFixed(1) + ' Wh (about ' +
+        (pel / pmet * 100).toFixed(0) + '% of the body energy used).';
+    }
+    ids.forEach(function (id) { document.getElementById(id).addEventListener('input', update); });
+    update();
+  })();
+</script>
+
+<!-- ///////////////// Time stamp (lab H3) ///////////////// -->
+<script>
+  async function getLastUpdatedTime() {
+    // REPLACE with your own GitHub username and repository name
+    const username = 'FEPSFY6976219';
+    const repo = 'FY6976219';
+
+    const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+
+    try {
+      const response = await fetch(url, {
+        method: 'GET',
+        headers: {
+          'Accept': 'application/vnd.github.v3+json',
+        }
+      });
+
+      if (!response.ok) {
+        throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+      }
+
+      const commits = await response.json();
+      if (commits && commits.length > 0) {
+        const lastCommitDate = new Date(commits[0].commit.committer.date);
+        // Displaying the time on load
+        document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+      } else {
+        document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+      }
+    } catch (error) {
+      console.error('Error fetching the last updated time:', error);
+      document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+    }
+  }
+
+  // Function to verify the last update time by re-fetching it from the API
+  async function verifyLastUpdatedTime() {
+    document.getElementById('last-updated').innerText = 'Verifying...';
+    await getLastUpdatedTime();
+    alert("Last modified time has been successfully verified from GitHub API.");
+  }
+
+  // Initial load to display the time on page load
+  window.addEventListener('load', getLastUpdatedTime);
+</script>
+
+<!-- ///////////////// Word count function (lab H3) ///////////////// -->
+<script>
+  // Function to calculate word count for a specified section
+  function displayWordCount(sectionId) {
+    // Get the text content from the specified section
+    const text = document.getElementById(sectionId).textContent;
+
+    // Split text into words based on spaces and filter out any empty strings
+    const wordArray = text.trim().split(/\s+/);
+
+    // Count the words
+    return wordArray.length;
+  }
+
+  // Total word count: title + main article text (Introduction to Conclusion, incl. table).
+  // The abstract and reference list are not counted.
+  function displayTotalWordCount() {
+    const TitleCount = displayWordCount("article-title");
+    const ArticleCount = displayWordCount("article-text");
+    const totalWordCount = TitleCount + ArticleCount;
+
+    // Display the total word count
+    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+  }
+
+  window.addEventListener('load', displayTotalWordCount);
+</script>
+</body>
+</html>
